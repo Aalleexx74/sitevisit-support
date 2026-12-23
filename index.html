@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SiteVisit — Support &amp; Privacy</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1c1c1e;
+      --muted: #5c5c62;
+      --line: #e4e4e8;
+      --paper: #f7f7f8;
+      --card: #ffffff;
+      --accent: #1f4e79;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.5;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      align-items: flex-start;
+      margin-bottom: 28px;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.8rem; }
+    h2 { margin: 0 0 12px; font-size: 1.2rem; }
+    p, li { color: var(--ink); }
+    .lede, .muted { color: var(--muted); }
+    section {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    ol.steps { padding-left: 1.2rem; margin: 0; }
+    ol.steps li { margin: 0 0 12px; }
+    ol.steps li:last-child { margin-bottom: 0; }
+    .lang-toggle {
+      display: flex;
+      gap: 8px;
+    }
+    .lang-toggle button {
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 8px 12px;
+      font: inherit;
+    }
+    .lang-toggle button[aria-pressed="true"] {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: white;
+    }
+    .contact-btn {
+      margin-top: 8px;
+      padding: 9px 14px;
+      border: 1px solid var(--accent);
+      border-radius: 10px;
+      background: var(--accent);
+      color: #ffffff;
+      font: inherit;
+      cursor: pointer;
+    }
+    .email {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 8px 12px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .email:hover { text-decoration: underline; }
+    [data-lang="de"] { display: none; }
+    html[lang="de"] [data-lang="en"] { display: none; }
+    html[lang="de"] [data-lang="de"] { display: block; }
+    html[lang="de"] span[data-lang="de"] { display: inline; }
+    html[lang="de"] li[data-lang="de"] { display: list-item; }
+    @media print {
+      body { background: white; }
+      main { max-width: none; padding: 0; }
+      header, .screen-only { display: none !important; }
+      #fact-sheet {
+        border: 0;
+        padding: 0;
+        margin: 0;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      #fact-sheet h2 { font-size: 16pt; }
+      #fact-sheet p, #fact-sheet li { font-size: 10.5pt; }
+      @page { size: A4; margin: 16mm; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>SiteVisit</h1>
+        <p class="lede" data-lang="en">Support and privacy for the offline inspection app.</p>
+        <p class="lede" data-lang="de">Support und Datenschutz für die Offline-Begehungs-App.</p>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-set-lang="de" aria-pressed="false">DE</button>
+      </div>
+    </header>
+
+    <section class="screen-only">
+      <h2 data-lang="en">Quick Guide</h2>
+      <h2 data-lang="de">Kurzanleitung</h2>
+      <ol class="steps" data-lang="en">
+        <li><strong>Create inspection.</strong> Enter the title, site, and report type. Optional details stay tucked away.</li>
+        <li><strong>Capture entries.</strong> Add a photo and mark it with a circle or arrow. Choose the entry type, then enter the title and note by keyboard or one-tap offline dictation.</li>
+        <li><strong>Export PDF.</strong> Choose the report language DE, EN, ES, FR, or IT and DIN A4 or US Letter. Share the PDF locally with AirDrop, Mail, or Files.</li>
+      </ol>
+      <ol class="steps" data-lang="de">
+        <li><strong>Begehung anlegen.</strong> Titel, Anlage und Berichtsart eintragen. Optionale Angaben bleiben eingeklappt.</li>
+        <li><strong>Einträge erfassen.</strong> Foto aufnehmen und mit Kreis oder Pfeil markieren. Eintragsart wählen, dann Titel und Notiz per Tastatur oder Offline-Diktat mit einem Tipp erfassen.</li>
+        <li><strong>PDF exportieren.</strong> Berichtssprache DE, EN, ES, FR oder IT und DIN A4 oder US Letter wählen. Das PDF lokal per AirDrop, Mail oder Dateien teilen.</li>
+      </ol>
+    </section>
+
+    <section class="screen-only">
+      <h2 data-lang="en">Privacy Policy</h2>
+      <h2 data-lang="de">Datenschutzerklärung</h2>
+      <p data-lang="en"><strong>Data Not Collected.</strong> SiteVisit does not collect personal data. Inspections, photos, voice notes, on-device transcriptions, and PDF reports stay in the local iOS app sandbox. There is no account, no cloud server, no analytics, and no advertising.</p>
+      <p data-lang="de"><strong>Keine Datenerhebung.</strong> SiteVisit erhebt keine personenbezogenen Daten. Begehungen, Fotos, Sprachnotizen, Transkriptionen auf dem Gerät und PDF-Berichte bleiben in der lokalen iOS-App-Sandbox. Es gibt kein Konto, keinen Cloud-Server, keine Analyse und keine Werbung.</p>
+      <p data-lang="en">The app works offline. Camera, photo library, microphone, and speech recognition are used only to capture and fill in entries on this iPhone. Speech recognition runs on the device.</p>
+      <p data-lang="de">Die App arbeitet offline. Kamera, Mediathek, Mikrofon und Spracherkennung dienen nur dazu, Einträge auf diesem iPhone zu erfassen. Die Spracherkennung läuft auf dem Gerät.</p>
+    </section>
+
+    <section id="fact-sheet">
+      <h2 data-lang="en">IT &amp; Privacy Fact Sheet for Companies &amp; Institutions</h2>
+      <h2 data-lang="de">IT- und Datenschutz-Nachweis für Unternehmen und Institutionen</h2>
+      <p data-lang="en">SiteVisit keeps inspection work on the iPhone. The points below can be checked without contacting the developer.</p>
+      <p data-lang="de">SiteVisit belässt die Begehungsarbeit auf dem iPhone. Die folgenden Punkte lassen sich ohne Kontakt zum Entwickler prüfen.</p>
+      <ol data-lang="en">
+        <li><strong>100% local and offline.</strong> All inspections, photos, voice transcriptions, and PDFs stay exclusively in the local iOS app sandbox, protected by iOS hardware encryption and Data Protection.</li>
+        <li><strong>Zero network and zero third-party SDKs.</strong> No cloud servers, no user accounts, no analytics, no crash trackers, and no third-party libraries. Apple standard frameworks only.</li>
+        <li><strong>60-second IT self-verification.</strong> Enable Airplane Mode: the app works identically. Then open iOS Settings → Privacy &amp; Security → App Privacy Report: SiteVisit shows 0 network connections.</li>
+        <li><strong>GDPR / no DPA required.</strong> Data never leaves the user’s device, and the developer has no technical access to customer data. No Data Processing Agreement (DPA / AVV) is required.</li>
+      </ol>
+      <ol data-lang="de">
+        <li><strong>100 % lokal und offline.</strong> Alle Begehungen, Fotos, Sprachtranskriptionen und PDFs bleiben ausschließlich in der lokalen iOS-App-Sandbox, geschützt durch die Hardware-Verschlüsselung von iOS und den Datenschutz (Data Protection).</li>
+        <li><strong>Kein Netz und keine Drittanbieter-SDKs.</strong> Keine Cloud-Server, keine Benutzerkonten, keine Analyse, keine Absturzmelder und keine Bibliotheken von Drittanbietern. Ausschließlich Standard-Frameworks von Apple.</li>
+        <li><strong>IT-Selbstprüfung in 60 Sekunden.</strong> Flugmodus einschalten: die App arbeitet unverändert. Danach iOS-Einstellungen → Datenschutz &amp; Sicherheit → App-Datenschutzbericht öffnen: SiteVisit zeigt 0 Netzwerkverbindungen.</li>
+        <li><strong>DSGVO / keine AVV erforderlich.</strong> Die Daten verlassen das Gerät der Nutzerin oder des Nutzers nicht, und der Entwickler hat keinen technischen Zugriff auf Kundendaten. Ein Auftragsverarbeitungsvertrag (AVV / DPA) ist nicht erforderlich.</li>
+      </ol>
+    </section>
+
+    <section class="screen-only">
+      <h2 data-lang="en">Support</h2>
+      <h2 data-lang="de">Support</h2>
+      <p data-lang="en">SiteVisit is a free private hobby project. Feedback is welcome. Support is provided on a best-effort basis.</p>
+      <p data-lang="de">SiteVisit ist ein kostenloses privates Hobbyprojekt. Rückmeldungen sind willkommen. Unterstützung erfolgt nach bestem Bemühen.</p>
+      <p class="muted" data-lang="en">Contact:</p>
+      <p class="muted" data-lang="de">Kontakt:</p>
+      <div id="contact-slot">
+        <button type="button" class="contact-btn" id="reveal-email">
+          <span data-lang="en">Show contact email</span>
+          <span data-lang="de">Kontakt-E-Mail anzeigen</span>
+        </button>
+      </div>
+    </section>
+  </main>
+  <script>
+    const buttons = document.querySelectorAll("[data-set-lang]");
+    function setLanguage(lang) {
+      document.documentElement.lang = lang;
+      buttons.forEach((button) => {
+        button.setAttribute("aria-pressed", button.dataset.setLang === lang ? "true" : "false");
+      });
+    }
+    buttons.forEach((button) => {
+      button.addEventListener("click", () => setLanguage(button.dataset.setLang));
+    });
+    const requested = new URLSearchParams(location.search).get("lang");
+    if (requested === "de" || requested === "en") {
+      setLanguage(requested);
+    } else if ((navigator.language || "").toLowerCase().startsWith("de")) {
+      setLanguage("de");
+    }
+    const revealBtn = document.getElementById("reveal-email");
+    if (revealBtn) {
+      revealBtn.addEventListener("click", () => {
+        const addr = ["pubs-schale", "9m"].join(".") + String.fromCharCode(64) + ["icloud", "com"].join(".");
+        const link = document.createElement("a");
+        link.className = "email";
+        link.href = "mai" + "lto:" + addr + "?subject=SiteVisit";
+        link.textContent = addr;
+        document.getElementById("contact-slot").replaceChildren(link);
+      });
+    }
+  </script>
+</body>
+</html>
